@@ -1,0 +1,64 @@
+/* Configurações Globais */
+html {
+    scroll-padding-top: 5rem; /* Ajustado para a altura da nav do Tailwind */
+    scroll-behavior: smooth;
+}
+
+/* Regras do Dark Mode Customizado */
+.darkmode--activated .bg-gray-50, 
+.darkmode--activated section.bg-light,
+.darkmode--activated #sobre,
+.darkmode--activated #interesses {
+    background-color: #d4d4d4 !important; /* Cor cinza/marrom solicitada */
+}
+
+.darkmode--activated header,
+.darkmode--activated #projetos {
+    background-color: #c5c5c5 !important;
+}
+
+.darkmode--activated #contato {
+    background-color: #c5c5c5 !important;
+    color: #000000 !important;
+}
+
+/* Cards no Dark Mode */
+.darkmode--activated .swiper-slide > div {
+    border: none !important;
+    border-radius: 0.75rem !important; 
+    overflow: hidden !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.6) !important;
+    background-color: #727272 !important; /* Cor do corpo do card */
+}
+
+.darkmode--activated .swiper-slide h5 {
+    color: #53c0ff !important; /* Azul claro do título */
+}
+
+.darkmode--activated .swiper-slide h6,
+.darkmode--activated .swiper-slide p {
+    color: #ffffff !important;
+}
+
+.darkmode--activated .swiper-slide span {
+    color: #ffffff !important;
+    background-color: #525252 !important;
+}
+
+/* Botões no Dark Mode */
+.darkmode--activated a[href="https://www.linkedin.com/in/bernardo-pavani"],
+.darkmode--activated a[href="https://github.com/BernardoPavani"],
+.darkmode--activated a[href^="mailto"] {
+    background-color: #d7d7d7 !important;
+    color: #000000 !important;
+    border: none !important;
+}
+
+.darkmode--activated a:hover {
+    background-color: #efefef !important;
+}
+
+/* Botão de Hero no Dark Mode */
+.darkmode--activated .darkmode-ignore {
+    color: #d7d7d7 !important;
+}

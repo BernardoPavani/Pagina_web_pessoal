@@ -1,0 +1,68 @@
+html {
+    /* Compensa a altura exata do seu menu superior (ajuste o valor se precisar) */
+    scroll-padding-top: 6.5rem; 
+    
+    /* Bônus de UX: Faz a rolagem deslizar suavemente em vez de pular seco */
+    scroll-behavior: smooth; 
+}
+
+.darkmode--activated .btn-primary {
+    isolation: isolate;
+    background-color: #53c0ff;
+    color: #000000;
+    border: none;
+}
+
+.darkmode--activated #interesses h5 {
+    isolation: isolate;
+    color: #fff;
+}
+
+.darkmode--activated .bg-light {
+    background-color: #c5c5c5 !important;
+}
+
+.darkmode--activated #contato {
+    background-color: #c5c5c5 !important;
+    color: #000000 !important;
+}
+
+.darkmode--activated .mt-3 .btn {
+    background-color: #d7d7d7  !important;
+    color: #000000 !important;
+    border: none;
+}
+
+.darkmode--activated .mt-3 .btn:hover {
+    background-color: #efefef  !important;
+}
+
+.darkmode--activated #sobre,
+.darkmode--activated #interesses {
+    background-color: #d4d4d4 !important;
+}
+
+.darkmode--activated .card {
+    border: none !important; 
+    border-radius: 0.375rem !important; /* Força as quinas arredondadas */
+    overflow: hidden !important; /* Corta a cor de fundo que tenta vazar das quinas */
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.6) !important;
+}
+
+.darkmode--activated .card-body {
+    color: #fff;
+    background-color: #727272 !important;
+}
+
+.darkmode--activated .card-title{
+    color: #53c0ff !important;
+}
+
+.darkmode--activated .card-subtitle{
+    color: #fff !important;
+}
+
+.darkmode--activated .badge{
+    color: #fff !important;
+    background-color: #525252  !important;
+}
